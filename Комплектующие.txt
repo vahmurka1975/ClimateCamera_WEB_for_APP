@@ -1,0 +1,27 @@
+Плата https://www.ozon.ru/search/?deny_category_prediction=true&from_global=true&text=Электронный+модуль&product_id=3190901474
+Дисплей https://www.ozon.ru/product/1sht-zhk-displey-2-4-240x320-tsvetnoy-bez-tachskrina-tft-rgb-pitanie-3-3-5v-spi-3-3v-77h42-5mm-4831914642/?is_apparel_size_selected=true&sh=cYriez6ZSw
+Блок питания 3,3в https://www.ozon.ru/product/rs-25-3-3-mean-well-blok-pitaniya-19-8vt-3-3v-6a-setchatyy-metallicheskiy-korpus-universalnyy-2153085938/?is_apparel_size_selected=true&sh=cYrie_r_pg
+Блок питания 12в https://www.ozon.ru/product/blok-pitaniya-12v-dlya-svetodiodnoy-lenty-i-svetilnikov-8-3a-100w-3674401999/?is_apparel_size_selected=true&sh=cYrieyccQw
+Блок реле https://www.ozon.ru/product/modul-rele-12-volt-4-kanala-elektromehanicheskoe-dlya-proektov-arduino-chetyrehkanalnyy-2050658568/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Энкодер https://www.ozon.ru/product/modul-enkodera-ec11-arduino-s-knopkoy-i-kolpachkom-832420460/?is_apparel_size_selected=true&sh=cYriezKFzA
+Твердотельное реле https://www.ozon.ru/product/rele-tverdotelnoe-odnofaznoe-rtp-40-da-ekf-proxima-40a-220v-213073591/?is_apparel_size_selected=true&sh=cYrieyccQw
+Радиатор https://www.ozon.ru/product/radiator-ohlazhdeniya-tverdotelnogo-rele-ssr-1273689302/?is_apparel_size_selected=true&sh=cYrie0pc9g
+Датчик температуры и влажности https://www.ozon.ru/product/datchik-vlazhnosti-i-temperatury-tsifrovoy-gy-21-htu21-1327737747/?is_apparel_size_selected=true&sh=cYrie0pc9g
+Макетная плата https://www.ozon.ru/product/pechatnaya-maketnaya-plata-5-x-7-sm-dvuhstoronnyaya-dlya-payki-gsmin-pcb1-zelenyy-374616304/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Держатель предохранителя BLX-2(A) 5x20 мм, панельный, 2 шт https://www.ozon.ru/product/derzhatel-predohranitelya-blx-2-a-5x20-mm-panelnyy-2-sht-tehnologiya-1326352399/?is_apparel_size_selected=true&sh=cYrieyccQw
+Плавкий предохранитель https://www.ozon.ru/search/?deny_category_prediction=true&from_global=true&text=Плавкий+предохранитель&product_id=4682445958
+Конденсатор электролитический https://www.ozon.ru/product/470mkf-35v-kondensator-elektroliticheskiy-aishi-seriya-rs-470uf-35v-40-105-10x16mm-5-sht-3298311294/?is_apparel_size_selected=true&sh=cYrieyccQw
+Конденсатор керамический https://www.ozon.ru/product/kondensator-0-1mkf-50v-10sht-x7r-keramicheskiy-2718777479/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Резистор 10 кОм https://www.ozon.ru/product/rezistor-10-kom-0-25vt-5-10sht-uglerodistyy-2985468550/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Резистор 1 кОм https://www.ozon.ru/product/rezistor-1-kom-0-25vt-5-10sht-uglerodistyy-2985468622/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Биполярный транзистор https://www.ozon.ru/product/bipolyarnyy-tranzistor-2n2222a-10-sht-npn-30-v-0-8-a-to-92-4788754551/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Винт М3*6 https://www.ozon.ru/product/vint-m3-6-otsinkovannyy-din7985-s-polukrugloy-golovoy-25-sht-3619263639/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Стойки нейлоновые https://www.ozon.ru/product/stoyki-neylonovye-htp-310-m3h10-mm-dlya-pechatnyh-plat-shestigrannye-otverstie-otverstie-mama-mama-4838177105/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Разъем GX12M-4B штекер 4pin (для подключения вентилятора и датчика) https://www.ozon.ru/product/razem-gx12m-4b-shteker-4pin-gx12m-4a-gnezdo-4pin-2-komplekta-1669467334/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Вентилятор https://www.ozon.ru/product/ventilyator-dlya-korpusa-thermalright-tl-c14cw-140x140x25-mm-pwm-trtlc14cw-1825670794/?is_apparel_size_selected=true&sh=cYriewIjGQ
+Провода (были заменены на ПГВА 0,5) https://www.ozon.ru/search/?deny_category_prediction=true&from_global=true&text=Пассивные+электронные+компоненты&product_id=1417589723
+Ящик https://baucenter.ru/product/boks-navesnoy-plastikovyy-242kh416kh102-mm-18-moduley-ip40-dkc-frame-shchrn-p-18-ctg-29228-29282-29283-875001101/
+Выключатель автоматический https://baucenter.ru/product/vyklyuchatel-avtomaticheskiy-2p-25-a-b-iek-karat-ctg-29228-29282-29285-875000246/
+Сальник https://baucenter.ru/product/salnik-ekf-pg11-ip54-otverstie-18-mm-provodnik-5-10-mm-4-sht-ctg-29228-29282-29283-875001740/
+Розетка 4 шт https://baucenter.ru/product/rozetka-iek-na-din-reyku-s-zazemleniem-ctg-29228-29282-29284-875000025/
+Шина 3 шт (+3,3в, +12В, - DC общий)
