@@ -39,7 +39,9 @@ static const char INDEX_HTML[] PROGMEM = R"CCHTML(<!doctype html>
 </div>
 </div>
 
-<section id="eventsPanel" class="card" role="tabpanel" aria-labelledby="eventsTab" hidden><h2>Журнал событий</h2><p class="muted">Последние 40 событий в оперативной памяти с привязкой к реальной дате и времени. Новые события сверху.</p><div class="event-tools"><button type="button" id="eventsRefresh">Обновить</button><button type="button" id="eventsDownload" class="secondary">Скачать TXT</button><label><input id="eventsAuto" type="checkbox" checked> Автообновление · 2 с</label></div><p id="eventsInfo" class="foot muted" role="status">Откройте вкладку для загрузки журнала.</p><div class="scroll"><table class="event-table"><thead><tr><th>Дата и время</th><th>Событие</th></tr></thead><tbody id="eventsRows"></tbody></table></div></section>
+<section id="eventsPanel" class="card" role="tabpanel" aria-labelledby="eventsTab" hidden><h2>Журнал событий</h2><p class="muted">Последние 40 событий в оперативной памяти с привязкой к реальной дате и времени. Новые события сверху.</p><div class="event-tools"><button type="button" id="eventsRefresh">Обновить</button><button type="button" id="eventsDownload" class="secondary">Скачать TXT</button><label><input id="eventsAuto" type="checkbox" checked> Автообновление · 2 с</label></div><p id="eventsInfo" class="foot muted" role="status">Откройте вкладку для загрузки журнала.</p><div class="scroll"><table class="event-table"><thead><tr><th>Дата и время</th><th>Событие</th></tr></thead>
+<tbody id="eventsRows"></tbody></table></div></section>
+<footer class="foot muted" style="text-align:center;margin-top:24px"><a href="https://qr.nspk.ru/BS1A0058M48QPB5B8J5AL5GN4J8HE039" target="_blank" rel="noopener" style="color:inherit">Поддержать проект</a></footer>
 </main>
 <script>
 'use strict';
